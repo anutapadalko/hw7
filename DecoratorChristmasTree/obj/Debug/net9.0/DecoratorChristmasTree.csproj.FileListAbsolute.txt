@@ -1,0 +1,14 @@
+D:\hw7\DecoratorChristmasTree\bin\Debug\net9.0\DecoratorChristmasTree.exe
+D:\hw7\DecoratorChristmasTree\bin\Debug\net9.0\DecoratorChristmasTree.deps.json
+D:\hw7\DecoratorChristmasTree\bin\Debug\net9.0\DecoratorChristmasTree.runtimeconfig.json
+D:\hw7\DecoratorChristmasTree\bin\Debug\net9.0\DecoratorChristmasTree.dll
+D:\hw7\DecoratorChristmasTree\bin\Debug\net9.0\DecoratorChristmasTree.pdb
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.AssemblyInfoInputs.cache
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.AssemblyInfo.cs
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.csproj.CoreCompileInputs.cache
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.dll
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\refint\DecoratorChristmasTree.dll
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.pdb
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\DecoratorChristmasTree.genruntimeconfig.cache
+D:\hw7\DecoratorChristmasTree\obj\Debug\net9.0\ref\DecoratorChristmasTree.dll

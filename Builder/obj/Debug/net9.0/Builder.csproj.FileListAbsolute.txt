@@ -1,0 +1,14 @@
+D:\hw7\Builder\bin\Debug\net9.0\Builder.exe
+D:\hw7\Builder\bin\Debug\net9.0\Builder.deps.json
+D:\hw7\Builder\bin\Debug\net9.0\Builder.runtimeconfig.json
+D:\hw7\Builder\bin\Debug\net9.0\Builder.dll
+D:\hw7\Builder\bin\Debug\net9.0\Builder.pdb
+D:\hw7\Builder\obj\Debug\net9.0\Builder.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\Builder\obj\Debug\net9.0\Builder.AssemblyInfoInputs.cache
+D:\hw7\Builder\obj\Debug\net9.0\Builder.AssemblyInfo.cs
+D:\hw7\Builder\obj\Debug\net9.0\Builder.csproj.CoreCompileInputs.cache
+D:\hw7\Builder\obj\Debug\net9.0\Builder.dll
+D:\hw7\Builder\obj\Debug\net9.0\refint\Builder.dll
+D:\hw7\Builder\obj\Debug\net9.0\Builder.pdb
+D:\hw7\Builder\obj\Debug\net9.0\Builder.genruntimeconfig.cache
+D:\hw7\Builder\obj\Debug\net9.0\ref\Builder.dll

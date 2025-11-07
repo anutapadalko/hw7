@@ -1,0 +1,14 @@
+D:\hw7\FactoryMethodExample\bin\Debug\net9.0\FactoryMethodExample.exe
+D:\hw7\FactoryMethodExample\bin\Debug\net9.0\FactoryMethodExample.deps.json
+D:\hw7\FactoryMethodExample\bin\Debug\net9.0\FactoryMethodExample.runtimeconfig.json
+D:\hw7\FactoryMethodExample\bin\Debug\net9.0\FactoryMethodExample.dll
+D:\hw7\FactoryMethodExample\bin\Debug\net9.0\FactoryMethodExample.pdb
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.AssemblyInfoInputs.cache
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.AssemblyInfo.cs
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.csproj.CoreCompileInputs.cache
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.dll
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\refint\FactoryMethodExample.dll
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.pdb
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\FactoryMethodExample.genruntimeconfig.cache
+D:\hw7\FactoryMethodExample\obj\Debug\net9.0\ref\FactoryMethodExample.dll

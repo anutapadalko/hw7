@@ -1,0 +1,14 @@
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.AssemblyInfoInputs.cache
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.AssemblyInfo.cs
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.csproj.CoreCompileInputs.cache
+D:\hw7\Mediator\bin\Debug\net9.0\Mediator.exe
+D:\hw7\Mediator\bin\Debug\net9.0\Mediator.deps.json
+D:\hw7\Mediator\bin\Debug\net9.0\Mediator.runtimeconfig.json
+D:\hw7\Mediator\bin\Debug\net9.0\Mediator.dll
+D:\hw7\Mediator\bin\Debug\net9.0\Mediator.pdb
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.dll
+D:\hw7\Mediator\obj\Debug\net9.0\refint\Mediator.dll
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.pdb
+D:\hw7\Mediator\obj\Debug\net9.0\Mediator.genruntimeconfig.cache
+D:\hw7\Mediator\obj\Debug\net9.0\ref\Mediator.dll

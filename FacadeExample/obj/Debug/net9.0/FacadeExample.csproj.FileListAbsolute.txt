@@ -1,0 +1,14 @@
+D:\hw7\FacadeExample\bin\Debug\net9.0\FacadeExample.exe
+D:\hw7\FacadeExample\bin\Debug\net9.0\FacadeExample.deps.json
+D:\hw7\FacadeExample\bin\Debug\net9.0\FacadeExample.runtimeconfig.json
+D:\hw7\FacadeExample\bin\Debug\net9.0\FacadeExample.dll
+D:\hw7\FacadeExample\bin\Debug\net9.0\FacadeExample.pdb
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.AssemblyInfoInputs.cache
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.AssemblyInfo.cs
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.csproj.CoreCompileInputs.cache
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.dll
+D:\hw7\FacadeExample\obj\Debug\net9.0\refint\FacadeExample.dll
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.pdb
+D:\hw7\FacadeExample\obj\Debug\net9.0\FacadeExample.genruntimeconfig.cache
+D:\hw7\FacadeExample\obj\Debug\net9.0\ref\FacadeExample.dll

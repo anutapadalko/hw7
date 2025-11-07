@@ -1,0 +1,14 @@
+D:\hw7\Triangle\bin\Debug\net9.0\Triangle.exe
+D:\hw7\Triangle\bin\Debug\net9.0\Triangle.deps.json
+D:\hw7\Triangle\bin\Debug\net9.0\Triangle.runtimeconfig.json
+D:\hw7\Triangle\bin\Debug\net9.0\Triangle.dll
+D:\hw7\Triangle\bin\Debug\net9.0\Triangle.pdb
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.GeneratedMSBuildEditorConfig.editorconfig
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.AssemblyInfoInputs.cache
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.AssemblyInfo.cs
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.csproj.CoreCompileInputs.cache
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.dll
+D:\hw7\Triangle\obj\Debug\net9.0\refint\Triangle.dll
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.pdb
+D:\hw7\Triangle\obj\Debug\net9.0\Triangle.genruntimeconfig.cache
+D:\hw7\Triangle\obj\Debug\net9.0\ref\Triangle.dll
